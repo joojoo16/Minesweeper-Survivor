@@ -1,0 +1,7 @@
+{
+  "name": "Mine Legend: Rogue Survivors",
+  "description": "A high-octane blend of classic Minesweeper logic and modern roguelike survivors combat. Defuse mines to heal, level up to gain powerful weapons, and survive endless hordes in a procedurally generated minefield.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
